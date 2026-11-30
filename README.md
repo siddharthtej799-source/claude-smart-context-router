@@ -11,7 +11,7 @@ Three specialist agents, three skills and a small local project index. The aim i
 - `quick-worker` (Haiku), `standard-worker` (Sonnet) and `deep-reasoner` (Opus) agents
 - `/smart-router`, `/smart-context` and `/smart-work` skills
 - Local index of file paths, symbols and imports; standard-library Python, no network
-- Installers for Windows, macOS and Linux with backups and a safe uninstall
+- Installers for Windows, macOS and Linux with backups and a safe uninstall (macOS and Linux not yet tested)
 
 ## Quick start
 

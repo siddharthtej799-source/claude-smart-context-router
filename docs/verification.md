@@ -1,6 +1,6 @@
 # Verification
 
-Version 1.0.0. Re-run the automated part with `python tests/test_package.py`; it uses temporary folders only. CI runs it on Linux, macOS and Windows: see the repository's Actions tab for the current result.
+Version 1.0.0 candidate (not yet released). Re-run the automated part with `python tests/test_package.py`; it uses temporary folders only. There is no CI workflow yet.
 
 ## Run by hand on Windows 11, Python 3.12.10 (30 November 2026)
 
@@ -15,6 +15,7 @@ Version 1.0.0. Re-run the automated part with `python tests/test_package.py`; it
 
 ## Not tested
 
+- macOS and Linux (the shell scripts have run only in Git Bash on Windows).
 - Claude Code CLI as a separate client.
 - Following the skills on real tasks over time (whether routing and search-first behaviour are applied).
 - Usage savings or output quality. Nothing has been benchmarked.

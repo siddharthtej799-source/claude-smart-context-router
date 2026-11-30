@@ -1,5 +1,6 @@
 # Known limitations
 
+- **macOS and Linux are untested**, and there is no CI workflow yet.
 - **No measured savings.** There is no benchmark. On small projects or short tasks the package may save nothing, and it adds a little context of its own.
 - Routing and "do not re-read" are instructions; Claude may not follow them every time.
 - Nothing switches your session's model automatically.
